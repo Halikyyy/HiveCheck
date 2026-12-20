@@ -1,0 +1,5 @@
+Flask
+Flask-WTF
+SQLAlchemy>=2.0
+psycopg[binary]>=3
+Werkzeug
